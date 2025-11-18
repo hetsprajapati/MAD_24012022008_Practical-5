@@ -117,6 +117,6 @@ This practical demonstrates:
 
 ---
 
-**Student**: Pratham (24172012068)  
+**Student**: Het s Prajapati (24012022008)  
 **Course**: Mobile Application Development  
 **Practical**: 5 - Jetpack Compose Navigation
